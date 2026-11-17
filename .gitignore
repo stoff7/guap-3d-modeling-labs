@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+lr4/output/
+lr4/screens/
+lr3/output/
+lr3/screens/
