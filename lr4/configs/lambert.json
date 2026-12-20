@@ -1,0 +1,32 @@
+{
+  "input": {
+    "file_name": "data/DepthMap_18.dat",
+    "skip_zero": true
+  },
+  "output": {
+    "file_name": "output/DepthMap_18.ply",
+    "format": "ply",
+    "image_file": "output/var18_lambert.bmp"
+  },
+  "reflection_model": {
+    "type": "lambert",
+    "ka": 0.12,
+    "kd": 0.88,
+    "albedo": [0.72, 0.78, 0.88]
+  },
+  "light": {
+    "direction": [0.45, 0.55, 0.85],
+    "color": [1.0, 0.98, 0.95],
+    "intensity": 1.0
+  },
+  "camera": {
+    "projection": "perspective",
+    "distance": 3.4,
+    "yaw_deg": 22.0,
+    "pitch_deg": -18.0,
+    "zoom": 1.05,
+    "image_width": 900,
+    "image_height": 680,
+    "background": [20, 24, 32]
+  }
+}

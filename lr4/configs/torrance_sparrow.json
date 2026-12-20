@@ -1,0 +1,36 @@
+{
+  "input": {
+    "file_name": "data/DepthMap_18.dat",
+    "skip_zero": true
+  },
+  "output": {
+    "file_name": "output/DepthMap_18.stl",
+    "format": "stl",
+    "image_file": "output/var18_torrance_sparrow.bmp"
+  },
+  "reflection_model": {
+    "type": "torrance_sparrow",
+    "ka": 0.08,
+    "kd": 0.50,
+    "ks": 0.80,
+    "roughness": 0.24,
+    "f0": 0.62,
+    "albedo": [0.76, 0.74, 0.70],
+    "specular_color": [1.0, 0.95, 0.88]
+  },
+  "light": {
+    "direction": [0.45, 0.55, 0.85],
+    "color": [1.0, 0.98, 0.95],
+    "intensity": 1.05
+  },
+  "camera": {
+    "projection": "perspective",
+    "distance": 3.4,
+    "yaw_deg": 22.0,
+    "pitch_deg": -18.0,
+    "zoom": 1.05,
+    "image_width": 900,
+    "image_height": 680,
+    "background": [20, 24, 32]
+  }
+}
